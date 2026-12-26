@@ -1,5 +1,10 @@
 # AutoLog
 
+> [!IMPORTANT]
+> 🚚 **AutoLog has moved.** It is now developed in the TrueMark public monorepo, at
+> [truemark/public/autolog](https://github.com/truemark/public/tree/main/autolog).
+> Open new issues and pull requests there.
+
 AWS CDK deployed stack that allows you to manipulate and ship AWS CloudWatch logs through tags.
 
 ## Installation
